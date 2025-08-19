@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Card Deception Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="lobby">
+  <h1>Card Deception Lobby</h1>
+  <input type="text" id="playerName" placeholder="Enter your name">
+  <button id="createRoom">Create Room</button>
+  <input type="text" id="roomIdInput" placeholder="Enter Room ID">
+  <button id="joinRoom">Join Room</button>
+</div>
+
+<div id="game" style="display:none;">
+  <h2 id="roomTitle"></h2>
+  <div id="scoreboard">
+    <span id="playerScore">0</span> - <span id="opponentScore">0</span>
+  </div>
+  <div id="cards">
+    <button id="stand">Stand</button>
+    <button id="replace1">Replace 1</button>
+    <button id="replace2">Replace 2</button>
+  </div>
+  <button id="returnLobby">Return to Lobby</button>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
